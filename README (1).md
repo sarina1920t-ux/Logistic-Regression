@@ -1,188 +1,76 @@
-::: {align="center"}
-# Diabetes Prediction with Logistic Regression
+<div align="center">
 
-`<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=38BDF8&center=true&vCenter=true&width=650&lines=Exploring+Data+with+Python;Learning+Machine+Learning;Logistic+Regression+Project" alt="Typing SVG" />`{=html}
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=28&pause=1000&color=7C3AED&center=true&vCenter=true&width=700&lines=Diabetes+Prediction;Machine+Learning+with+Python;Learning+by+Building+Projects" alt="Typing SVG" />
 
-`<br>`{=html}
+<br>
 
-`<img src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" width="420" alt="Coding animation">`{=html}
+<img src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" width="380" alt="Coding animation">
 
-`<br>`{=html}
+<br><br>
 
-![Python](https://img.shields.io/badge/Python-3.x-blue?logo=python&logoColor=white)
-![Pandas](https://img.shields.io/badge/Pandas-Data%20Analysis-150458?logo=pandas&logoColor=white)
-![Scikit-learn](https://img.shields.io/badge/Scikit--learn-Machine%20Learning-F7931E?logo=scikitlearn&logoColor=white)
-![Status](https://img.shields.io/badge/Project-Learning%20Project-success)
-:::
+### 🧠 Turning data into meaningful insights.
 
-------------------------------------------------------------------------
+**A Python machine learning project built with curiosity, creativity, and a passion for learning.**
 
-## About the Project
+<br>
 
-This project is a beginner-friendly machine learning project that uses
-**Logistic Regression** to predict diabetes outcomes from medical
-dataset features.
+<img src="https://img.shields.io/badge/Python-3.x-3776AB?style=for-the-badge&logo=python&logoColor=white" />
+<img src="https://img.shields.io/badge/Machine%20Learning-Project-8B5CF6?style=for-the-badge" />
+<img src="https://img.shields.io/badge/Scikit--learn- F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white" />
 
-The main goal was to practice the basic machine learning workflow:
-exploring a dataset, preparing the data, training a model, and
-evaluating its performance.
+</div>
 
-> This project is for educational purposes only. It is not a medical
-> diagnostic tool.
+---
 
-## Dataset
+## ✨ About This Project
 
-The dataset used in this project contains **392 rows** and **9
-columns**:
+Welcome to **Diabetes Prediction**!
 
--   8 input features
--   1 target column: `Outcome`
+This repository is part of my journey into the world of **Python, Data Science, and Machine Learning**.
 
-### Features
+I built this project to explore how computers can learn patterns from data and make predictions using machine learning.
 
-  Feature                      Description
-  ---------------------------- ----------------------------
-  `Pregnancies`                Number of pregnancies
-  `Glucose`                    Glucose measurement
-  `BloodPressure`              Blood pressure measurement
-  `SkinThickness`              Skin thickness measurement
-  `Insulin`                    Insulin measurement
-  `BMI`                        Body mass index
-  `DiabetesPedigreeFunction`   Diabetes pedigree function
-  `Age`                        Age
-  `Outcome`                    Target label (0 or 1)
+Every project is another step forward — and this is one of them. 🚀
 
-## Technologies Used
+## ⚡ Built With
 
--   **Python** --- Main programming language
--   **Pandas** --- Data loading and analysis
--   **NumPy** --- Numerical operations
--   **Matplotlib** --- Data visualization
--   **Seaborn** --- Statistical visualizations
--   **Scikit-learn** --- Model training and evaluation
--   **Jupyter Notebook** --- Experimentation and exploration
+<div align="center">
 
-## Project Workflow
+| Python | Pandas | NumPy | Scikit-learn |
+|:---:|:---:|:---:|:---:|
+| 🐍 | 🐼 | 🔢 | 🤖 |
 
-1.  Load the dataset with Pandas.
-2.  Explore the data and review its statistical summary.
-3.  Visualize selected features and their relationships.
-4.  Separate input features (`X`) from the target (`y`).
-5.  Split the data into training and testing sets.
-6.  Train a Logistic Regression model.
-7.  Make predictions on the test set.
-8.  Evaluate the model using accuracy, confusion matrix, and
-    classification report.
+</div>
 
-## Model
+## 🎯 What Makes It Interesting?
 
-The project uses **Logistic Regression** from Scikit-learn.
+- 📊 Exploring and understanding real-world-style data
+- 🧹 Preparing data for machine learning
+- 🤖 Building a prediction model with Logistic Regression
+- 📈 Learning how machine learning models work
+- 💡 Improving my skills through hands-on practice
 
-``` python
-from sklearn.linear_model import LogisticRegression
+## 🌱 My Learning Journey
 
-model = LogisticRegression(max_iter=1000)
-model.fit(X_train, y_train)
+I'm learning by building, experimenting, making mistakes, and improving one project at a time.
 
-predictions = model.predict(X_test)
-```
+**More ideas. More experiments. Better code.**
 
-## Results
+---
 
-The model achieved an accuracy of approximately:
+<div align="center">
 
-::: {align="center"}
-# 77.78%
+### 💜 Thanks for stopping by!
 
-**Accuracy on the test set**
-:::
+If you like this project, consider giving it a ⭐
 
-### Confusion Matrix
+<br>
 
-``` text
-[[45  7]
- [11 16]]
-```
+<img src="https://img.shields.io/badge/Made%20with-Python-3776AB?style=flat-square&logo=python&logoColor=white" />
+<img src="https://img.shields.io/badge/Keep-Learning-7C3AED?style=flat-square" />
 
-### Classification Report
+<br><br>
 
-  Class            Precision   Recall   F1-score   Support
-  -------------- ----------- -------- ---------- ---------
-  0                     0.80     0.87       0.83        52
-  1                     0.70     0.59       0.64        27
-  **Accuracy**                          **0.77**    **79**
+*“Great things are built one line of code at a time.”*
 
-These results are from one train/test split. Performance may change with
-a different split or dataset.
-
-## Getting Started
-
-### 1. Clone the repository
-
-``` bash
-git clone https://github.com/sarina1920t-ux/Logistic-Regression.git
-cd Logistic-Regression
-```
-
-### 2. Install the dependencies
-
-``` bash
-pip install -r requirements.txt
-```
-
-### 3. Run the Python file
-
-``` bash
-python diabetes.py
-```
-
-You can also open the Jupyter Notebook to explore the project step by
-step.
-
-## Project Structure
-
-``` text
-Logistic-Regression/
-│
-├── diabetes.py
-├── diabetes.csv
-├── Diabetes-1.ipynb
-├── requirements.txt
-└── README.md
-```
-
-*Make sure the filenames in this section match the files uploaded to the
-repository.*
-
-## What I Practiced
-
--   Loading and exploring CSV datasets
--   Understanding features and target labels
--   Splitting data into training and testing sets
--   Training a Logistic Regression model
--   Making predictions
--   Evaluating a classification model
--   Using Python's data science libraries
-
-## Future Improvements
-
--   Try other classification algorithms.
--   Improve the evaluation process.
--   Compare model performance using additional metrics.
--   Add clearer visualizations.
-
-## Disclaimer
-
-This project is created for learning and experimentation. Its
-predictions must not be used for medical decisions, diagnosis, or
-treatment.
-
-------------------------------------------------------------------------
-
-::: {align="center"}
-**Thanks for visiting!**
-
-If you find this project useful, feel free to leave a ⭐.
-
-Made with Python and curiosity.
-:::
+</div>
